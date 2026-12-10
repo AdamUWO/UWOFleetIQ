@@ -1,0 +1,123 @@
+========================================================================
+PREVENTIVE SERVICE & MILEAGE REMINDER DISPATCH
+Generated Date : 2026-12-08
+Actionable Fleet Items: 16 (6 OVERDUE, 10 DUE SOON)
+========================================================================
+
+------------------------------------------------------------------------
+SECTION 1: OVERDUE — IMMEDIATE SHOP DISPATCH (6)
+------------------------------------------------------------------------
+[SED-303] 2022 Toyota Camry Fleet (Sedan)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : OVERDUE — Overdue by 10 days
+  Odometer Status  : 41,200 mi (Due at 41,600 mi)
+  Date Threshold   : 2026-11-28 | Burn Rate: 40.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+[VAN-107] 2023 Mercedes Sprinter 2500 (Cargo Van)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : OVERDUE — Overdue by 8 days
+  Odometer Status  : 47,290 mi (Due at 49,400 mi)
+  Date Threshold   : 2026-11-30 | Burn Rate: 48.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+[VAN-102] 2022 Ford Transit 250 (Cargo Van)
+  Service Required : Fluid Flushes
+  Urgency / Reason : OVERDUE — Overdue by 410 mi
+  Odometer Status  : 76,410 mi (Due at 76,000 mi)
+  Date Threshold   : 2030-09-28 | Burn Rate: 65.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+[VAN-107] 2023 Mercedes Sprinter 2500 (Cargo Van)
+  Service Required : New Tires
+  Urgency / Reason : OVERDUE — Overdue by 290 mi
+  Odometer Status  : 47,290 mi (Due at 47,000 mi)
+  Date Threshold   : 2029-08-31 | Burn Rate: 48.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+[TRK-204] 2021 Freightliner M2 106 (Box Truck)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : OVERDUE — Overdue by 250 mi & 6 days
+  Odometer Status  : 112,350 mi (Due at 112,100 mi)
+  Date Threshold   : 2026-12-02 | Burn Rate: 62.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+[TRK-204] 2021 Freightliner M2 106 (Box Truck)
+  Service Required : Brake Replacement
+  Urgency / Reason : OVERDUE — Overdue by 350 mi
+  Odometer Status  : 112,350 mi (Due at 112,000 mi)
+  Date Threshold   : 2029-09-02 | Burn Rate: 62.0 mi/day
+  Action           : Pull from active route or schedule immediate bay slot.
+
+------------------------------------------------------------------------
+SECTION 2: DUE SOON — SCHEDULE PREVENTIVE SERVICE (10)
+------------------------------------------------------------------------
+[TRK-201] 2022 Isuzu NPR-HD (Box Truck)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in ~2 days (est. mileage rate)
+  Odometer Status  : 75,740 mi (Due at 75,900 mi, 160 mi left)
+  Date Threshold   : 2026-12-24 | Est. Days Left: 2.4 days (66.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[TRK-201] 2022 Isuzu NPR-HD (Box Truck)
+  Service Required : Fluid Flushes
+  Urgency / Reason : DUE SOON — Due in ~4 days (est. mileage rate)
+  Odometer Status  : 75,740 mi (Due at 76,000 mi, 260 mi left)
+  Date Threshold   : 2030-09-24 | Est. Days Left: 3.9 days (66.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[VAN-105] 2023 Ram ProMaster 2500 (Cargo Van)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in ~5 days (est. mileage rate)
+  Odometer Status  : 55,680 mi (Due at 56,000 mi, 320 mi left)
+  Date Threshold   : 2026-12-22 | Est. Days Left: 5.2 days (61.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[VAN-105] 2023 Ram ProMaster 2500 (Cargo Van)
+  Service Required : Brake Replacement
+  Urgency / Reason : DUE SOON — Due in ~5 days (est. mileage rate)
+  Odometer Status  : 55,680 mi (Due at 56,000 mi, 320 mi left)
+  Date Threshold   : 2029-09-22 | Est. Days Left: 5.2 days (61.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[VAN-102] 2022 Ford Transit 250 (Cargo Van)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in ~6 days (est. mileage rate)
+  Odometer Status  : 76,410 mi (Due at 76,800 mi, 390 mi left)
+  Date Threshold   : 2026-12-28 | Est. Days Left: 6.0 days (65.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[SED-301] 2024 Honda Accord Hybrid (Sedan)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in 6 days (date)
+  Odometer Status  : 28,450 mi (Due at 29,100 mi, 650 mi left)
+  Date Threshold   : 2026-12-14 | Est. Days Left: 6.0 days (38.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[VAN-109] 2024 Ford E-Transit (Cargo Van)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in ~6 days (est. mileage rate)
+  Odometer Status  : 46,720 mi (Due at 47,000 mi, 280 mi left)
+  Date Threshold   : 2026-12-16 | Est. Days Left: 6.2 days (45.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[VAN-109] 2024 Ford E-Transit (Cargo Van)
+  Service Required : New Tires
+  Urgency / Reason : DUE SOON — Due in ~6 days (est. mileage rate)
+  Odometer Status  : 46,720 mi (Due at 47,000 mi, 280 mi left)
+  Date Threshold   : 2029-09-16 | Est. Days Left: 6.2 days (45.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[TRK-206] 2020 Hino 268A (Box Truck)
+  Service Required : New Tires
+  Urgency / Reason : DUE SOON — Due in ~7 days (est. mileage rate)
+  Odometer Status  : 140,620 mi (Due at 141,000 mi, 380 mi left)
+  Date Threshold   : 2029-09-20 | Est. Days Left: 7.0 days (54.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.
+
+[TRK-206] 2020 Hino 268A (Box Truck)
+  Service Required : Oil Change & Tire Rotation
+  Urgency / Reason : DUE SOON — Due in 12 days (date)
+  Odometer Status  : 140,620 mi (Due at 141,500 mi, 880 mi left)
+  Date Threshold   : 2026-12-20 | Est. Days Left: 12.0 days (54.0 mi/day)
+  Action           : Assign upcoming maintenance window before threshold is crossed.

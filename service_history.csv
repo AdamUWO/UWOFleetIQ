@@ -1,0 +1,44 @@
+log_id,vehicle_id,service_date,service_odometer,service_type,notes
+LOG-0001,TRK-204,2026-03-09,95940,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0002,TRK-204,2026-06-07,101520,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0003,TRK-204,2026-09-05,107100,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0004,VAN-102,2026-04-04,60100,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0005,VAN-102,2026-07-03,65950,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0006,VAN-102,2026-10-01,71800,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0007,VAN-107,2026-03-07,35760,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0008,VAN-107,2026-06-05,40080,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0009,VAN-107,2026-09-03,44400,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0010,SED-303,2026-03-05,29400,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0011,SED-303,2026-06-03,33000,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0012,SED-303,2026-09-01,36600,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0013,TRK-201,2026-03-31,59020,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0014,TRK-201,2026-06-29,64960,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0015,TRK-201,2026-09-27,70900,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0016,VAN-105,2026-03-29,40020,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0017,VAN-105,2026-06-27,45510,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0018,VAN-105,2026-09-25,51000,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0019,VAN-109,2026-03-23,33900,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0020,VAN-109,2026-06-21,37950,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0021,VAN-109,2026-09-19,42000,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0022,SED-301,2026-03-21,17260,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0023,SED-301,2026-06-19,20680,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0024,SED-301,2026-09-17,24100,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0025,TRK-206,2026-03-27,126780,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0026,TRK-206,2026-06-25,131640,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0027,TRK-206,2026-09-23,136500,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0028,VAN-101,2026-05-09,22580,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0029,VAN-101,2026-08-07,26990,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0030,VAN-101,2026-11-05,31400,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0031,VAN-103,2026-05-04,60440,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0032,VAN-103,2026-08-02,65120,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0033,VAN-103,2026-10-31,69800,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0034,TRK-202,2026-05-16,47520,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0035,TRK-202,2026-08-14,53460,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0036,TRK-202,2026-11-12,59400,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0037,TRK-203,2026-04-24,82400,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0038,TRK-203,2026-07-23,87800,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0039,TRK-203,2026-10-21,93200,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0040,SED-302,2026-04-29,14180,Oil Change & Tire Rotation,"Routine 5,000 mi oil change & tire rotation completed."
+LOG-0041,SED-302,2026-07-28,17690,Oil Change & Tire Rotation,Multi-point inspection passed; oil and tire rotation logged.
+LOG-0042,SED-302,2026-10-26,21200,Oil Change & Tire Rotation,Completed on schedule at fleet bay.
+LOG-0043,SED-304,2026-11-10,8500,Oil Change & Tire Rotation,Initial break-in oil change & tire rotation.

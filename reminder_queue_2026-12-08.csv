@@ -1,0 +1,17 @@
+vehicle_id,vehicle_name,vehicle_type,service_type,status,reason,current_odometer,next_due_miles,remaining_miles,next_due_date,days_until_date_due,avg_daily_miles,est_days_left
+SED-303,2022 Toyota Camry Fleet,Sedan,Oil Change & Tire Rotation,OVERDUE,Overdue by 10 days,41200,41600,400,2026-11-28,-10,40.0,-10.0
+VAN-107,2023 Mercedes Sprinter 2500,Cargo Van,Oil Change & Tire Rotation,OVERDUE,Overdue by 8 days,47290,49400,2110,2026-11-30,-8,48.0,-8.0
+VAN-102,2022 Ford Transit 250,Cargo Van,Fluid Flushes,OVERDUE,Overdue by 410 mi,76410,76000,-410,2030-09-28,1390,65.0,-6.3
+VAN-107,2023 Mercedes Sprinter 2500,Cargo Van,New Tires,OVERDUE,Overdue by 290 mi,47290,47000,-290,2029-08-31,997,48.0,-6.0
+TRK-204,2021 Freightliner M2 106,Box Truck,Oil Change & Tire Rotation,OVERDUE,Overdue by 250 mi & 6 days,112350,112100,-250,2026-12-02,-6,62.0,-6.0
+TRK-204,2021 Freightliner M2 106,Box Truck,Brake Replacement,OVERDUE,Overdue by 350 mi,112350,112000,-350,2029-09-02,999,62.0,-5.6
+TRK-201,2022 Isuzu NPR-HD,Box Truck,Oil Change & Tire Rotation,DUE SOON,Due in ~2 days (est. mileage rate),75740,75900,160,2026-12-24,16,66.0,2.4
+TRK-201,2022 Isuzu NPR-HD,Box Truck,Fluid Flushes,DUE SOON,Due in ~4 days (est. mileage rate),75740,76000,260,2030-09-24,1386,66.0,3.9
+VAN-105,2023 Ram ProMaster 2500,Cargo Van,Oil Change & Tire Rotation,DUE SOON,Due in ~5 days (est. mileage rate),55680,56000,320,2026-12-22,14,61.0,5.2
+VAN-105,2023 Ram ProMaster 2500,Cargo Van,Brake Replacement,DUE SOON,Due in ~5 days (est. mileage rate),55680,56000,320,2029-09-22,1019,61.0,5.2
+VAN-102,2022 Ford Transit 250,Cargo Van,Oil Change & Tire Rotation,DUE SOON,Due in ~6 days (est. mileage rate),76410,76800,390,2026-12-28,20,65.0,6.0
+SED-301,2024 Honda Accord Hybrid,Sedan,Oil Change & Tire Rotation,DUE SOON,Due in 6 days (date),28450,29100,650,2026-12-14,6,38.0,6.0
+VAN-109,2024 Ford E-Transit,Cargo Van,Oil Change & Tire Rotation,DUE SOON,Due in ~6 days (est. mileage rate),46720,47000,280,2026-12-16,8,45.0,6.2
+VAN-109,2024 Ford E-Transit,Cargo Van,New Tires,DUE SOON,Due in ~6 days (est. mileage rate),46720,47000,280,2029-09-16,1013,45.0,6.2
+TRK-206,2020 Hino 268A,Box Truck,New Tires,DUE SOON,Due in ~7 days (est. mileage rate),140620,141000,380,2029-09-20,1017,54.0,7.0
+TRK-206,2020 Hino 268A,Box Truck,Oil Change & Tire Rotation,DUE SOON,Due in 12 days (date),140620,141500,880,2026-12-20,12,54.0,12.0
